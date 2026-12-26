@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dev-Detective | GitHub Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Dev<span>Detective.</span></a>
+
+        <nav>
+            <a href="#search-section">Explore</a>
+            <a href="#battle-section">Battle Mode</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <p class="tagline">THE DEVELOPER DISCOVERY TOOL</p>
+
+            <h1>Discover Developers.<br>
+                <span>Explore Their Code.</span>
+            </h1>
+
+            <p class="hero-description">
+                Search GitHub profiles, explore repositories
+                and compare developers through their stars.
+            </p>
+        </section>
+
+        <!-- Search Section -->
+        <section id="search-section" class="section">
+
+            <h2>Find a Developer</h2>
+
+            <p class="section-description">
+                Enter a GitHub username to explore their profile.
+            </p>
+
+            <form id="search-form" class="search-form">
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter GitHub username..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="search-btn">
+                    Search
+                </button>
+
+            </form>
+
+            <div id="profile-status" class="status"></div>
+
+            <div id="profile-container"></div>
+
+            <div id="repositories-section" hidden>
+                <h2 class="repo-heading">Latest Repositories</h2>
+
+                <div id="repositories-container"
+                     class="repo-grid">
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Battle Mode -->
+        <section id="battle-section" class="section battle-section">
+
+            <div class="battle-heading">
+                <p class="tagline">DEVELOPER CHALLENGE</p>
+
+                <h2>Battle Mode</h2>
+
+                <p class="section-description">
+                    Compare two GitHub developers and find
+                    who has collected more repository stars.
+                </p>
+            </div>
+
+            <button id="battle-toggle" class="toggle-btn"
+                    type="button">
+                Enable Battle Mode
+            </button>
+
+            <div id="battle-container" hidden>
+
+                <form id="battle-form" class="battle-form">
+
+                    <input
+                        type="text"
+                        id="player-one"
+                        placeholder="First GitHub username"
+                        required
+                    >
+
+                    <span class="vs">VS</span>
+
+                    <input
+                        type="text"
+                        id="player-two"
+                        placeholder="Second GitHub username"
+                        required
+                    >
+
+                    <button type="submit">
+                        Compare Developers
+                    </button>
+
+                </form>
+
+                <div id="battle-status" class="status"></div>
+
+                <div id="battle-results"
+                     class="battle-results">
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Dev-Detective | Built using JavaScript & GitHub REST API</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

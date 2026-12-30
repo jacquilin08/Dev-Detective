@@ -73,6 +73,7 @@ Use the Developer Battle to compare two GitHub user names.
 No back-end or database is needed for this project.
 
 Project Files
+
 Dev-Detective/
 index.html
 style.css

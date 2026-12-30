@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "receipt_id": "RCP-PORTAL-S01",
+  "candidate_id": "PDIT-INT-1310",
+  "candidate_name": "Jacquilin S",
+  "candidate_email": "jacquilinjayasheli@gmail.com",
+  "track": "INT",
+  "college_code": "JANSONS-INSTITUT",
+  "item_type": "sprint",
+  "item_code": "S01",
+  "item_title": "Sprint 1: The Corporate Brand — Your First Deliverable",
+  "ai_allowed": true,
+  "github_url": "https://github.com/jacquilin08/prodesk-corporate-landing",
+  "live_url": "https://prodesk-corporate-landing.vercel.app/",
+  "video_url": "https://drive.google.com/file/d/1nZyOl33_wve3rT5k3afY-ZgGgRnofHaV/view?usp=sharing",
+  "submitted_at_utc": "2026-12-10T07:06:48.973+00:00"
+}

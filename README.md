@@ -1,5 +1,7 @@
 Dev Detective
+
 Overview
+
 I created a ‘Dev Detective’ – GitHub developer exploration tool as part
 of my API Hunter challenge. This allows users to search for GitHub
 developers and see both their profile information and list of
